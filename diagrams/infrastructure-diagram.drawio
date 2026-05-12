@@ -1,0 +1,80 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="oaXnqXTvlsfKIqy1rbgs">
+    <mxGraphModel dx="1414" dy="751" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Zsffdifn9CyE4aO20wiK-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;" value="" vertex="1">
+          <mxGeometry height="270" width="737" x="33" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="Zsffdifn9CyE4aO20wiK-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="AWS Cloud" vertex="1">
+          <mxGeometry height="30" width="107" x="33" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="Zsffdifn9CyE4aO20wiK-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="225" width="716" x="44" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="Zsffdifn9CyE4aO20wiK-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="VPC :&amp;nbsp;&lt;code data-path-to-node=&quot;3,0,0&quot; data-index-in-node=&quot;9&quot;&gt;production_vpc&lt;/code&gt;" vertex="1">
+          <mxGeometry height="30" width="206" x="44" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="Zsffdifn9CyE4aO20wiK-5" parent="1" style="whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="170" width="260" x="64" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="Zsffdifn9CyE4aO20wiK-6" parent="1" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="170" width="270" x="480" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="Zsffdifn9CyE4aO20wiK-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Subnet-Public:&amp;nbsp;public_dmz_subnet" vertex="1">
+          <mxGeometry height="30" width="233" x="57" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="Zsffdifn9CyE4aO20wiK-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Subnet-Privé:&amp;nbsp;private_secure_subnet" vertex="1">
+          <mxGeometry height="30" width="240" x="480" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="Zsffdifn9CyE4aO20wiK-9" parent="1" style="html=1;whiteSpace=wrap;shape=isoCube2;backgroundOutline=1;isoAngle=15;" value="Server" vertex="1">
+          <mxGeometry height="50" width="89.5" x="80.5" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="Zsffdifn9CyE4aO20wiK-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="Gateway Instance" vertex="1">
+          <mxGeometry height="30" width="120" x="65" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="Zsffdifn9CyE4aO20wiK-11" parent="1" style="html=1;whiteSpace=wrap;shape=isoCube2;backgroundOutline=1;isoAngle=15;" value="Server" vertex="1">
+          <mxGeometry height="50" width="89.5" x="505.5" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="Zsffdifn9CyE4aO20wiK-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="Internal Application Host" vertex="1">
+          <mxGeometry height="30" width="150" x="475" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="Zsffdifn9CyE4aO20wiK-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="&quot;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;internal_app_host&quot;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="130" x="485" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="Zsffdifn9CyE4aO20wiK-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="&quot;mgm_gateway_instance&quot;" vertex="1">
+          <mxGeometry height="30" width="160" x="56" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="Zsffdifn9CyE4aO20wiK-15" parent="1" style="html=1;whiteSpace=wrap;shape=isoCube2;backgroundOutline=1;isoAngle=15;" value="" vertex="1">
+          <mxGeometry height="46" width="60" x="372" y="464" as="geometry" />
+        </mxCell>
+        <mxCell id="Zsffdifn9CyE4aO20wiK-16" edge="1" parent="1" source="Zsffdifn9CyE4aO20wiK-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="Zsffdifn9CyE4aO20wiK-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Zsffdifn9CyE4aO20wiK-19" connectable="0" parent="Zsffdifn9CyE4aO20wiK-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Port: 22 (SSH)" vertex="1">
+          <mxGeometry relative="1" x="0.544" y="-1" as="geometry">
+            <mxPoint x="24" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zsffdifn9CyE4aO20wiK-21" edge="1" parent="1" source="Zsffdifn9CyE4aO20wiK-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="Zsffdifn9CyE4aO20wiK-11">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="125" y="300" />
+              <mxPoint x="440" y="300" />
+              <mxPoint x="440" y="325" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zsffdifn9CyE4aO20wiK-23" connectable="0" parent="Zsffdifn9CyE4aO20wiK-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Port: 22 (SSH)" vertex="1">
+          <mxGeometry relative="1" x="-0.2017" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zsffdifn9CyE4aO20wiK-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="workstation" vertex="1">
+          <mxGeometry height="30" width="80" x="361.5" y="510" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
